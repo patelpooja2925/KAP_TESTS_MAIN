@@ -49,7 +49,7 @@ const methods = Cypress.expose('transaction_methods');
                 const randomPhoneNumber = faker.phone.phoneNumber('###-###-####');
                 const randomZipCode = faker.address.zipCode('?#?-#?#');
 
-                cy.loginB2C_CAMM();
+                cy.loginB2C_CAM();
 cy.wait(5000)
                 cy.get('#menu-item-transactions')
   .contains(Cypress.expose('menu_items').item_transactions)
@@ -134,7 +134,7 @@ cy.wait(2000)
                 const randomPhoneNumber = faker.phone.phoneNumber('###-###-####');
                 const randomZipCode = faker.address.zipCode('?#?-#?#');
 
-                cy.loginB2C_CAMM();
+                cy.loginB2C_CAM();
 
                  cy.get('#menu-item-transactions')
   .contains(Cypress.expose('menu_items').item_transactions)
@@ -228,7 +228,7 @@ cy.get('#txtAmount', { timeout: 20000 })
                         const randomPhoneNumber = faker.phone.phoneNumber('###-###-####');
                         const randomZipCode = faker.address.zipCode('?#?-#?#');
         
-                        cy.loginB2C_CAMM();
+                        cy.loginB2C_CAM();
         
                          cy.get('#menu-item-transactions')
   .contains(Cypress.expose('menu_items').item_transactions)
